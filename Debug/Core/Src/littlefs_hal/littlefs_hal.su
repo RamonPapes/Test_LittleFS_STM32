@@ -1,0 +1,4 @@
+../Core/Src/littlefs_hal/littlefs_hal.c:12:5:mem_read	32	static
+../Core/Src/littlefs_hal/littlefs_hal.c:20:5:mem_write	32	static
+../Core/Src/littlefs_hal/littlefs_hal.c:28:5:mem_erase	24	static
+../Core/Src/littlefs_hal/littlefs_hal.c:34:5:mem_sync	16	static

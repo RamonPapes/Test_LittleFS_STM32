@@ -1,0 +1,9 @@
+../Core/Src/littlefs/bd/../../littlefs/bd/../../littlefs/lfs_util.h:219:21:lfs_malloc	1
+../Core/Src/littlefs/bd/../../littlefs/bd/../../littlefs/lfs_util.h:229:20:lfs_free	1
+../Core/Src/littlefs/bd/lfs_rambd.c:10:5:lfs_rambd_createcfg	4
+../Core/Src/littlefs/bd/lfs_rambd.c:48:5:lfs_rambd_create	1
+../Core/Src/littlefs/bd/lfs_rambd.c:63:5:lfs_rambd_destroy	2
+../Core/Src/littlefs/bd/lfs_rambd.c:74:5:lfs_rambd_read	1
+../Core/Src/littlefs/bd/lfs_rambd.c:93:5:lfs_rambd_prog	3
+../Core/Src/littlefs/bd/lfs_rambd.c:120:5:lfs_rambd_erase	2
+../Core/Src/littlefs/bd/lfs_rambd.c:137:5:lfs_rambd_sync	1

@@ -1,0 +1,9 @@
+../Core/Src/littlefs/bd/../../littlefs/bd/../../littlefs/lfs_util.h:219:21:lfs_malloc	16	static
+../Core/Src/littlefs/bd/../../littlefs/bd/../../littlefs/lfs_util.h:229:20:lfs_free	16	static
+../Core/Src/littlefs/bd/lfs_rambd.c:10:5:lfs_rambd_createcfg	24	static
+../Core/Src/littlefs/bd/lfs_rambd.c:48:5:lfs_rambd_create	24	static
+../Core/Src/littlefs/bd/lfs_rambd.c:63:5:lfs_rambd_destroy	24	static
+../Core/Src/littlefs/bd/lfs_rambd.c:74:5:lfs_rambd_read	32	static
+../Core/Src/littlefs/bd/lfs_rambd.c:93:5:lfs_rambd_prog	32	static
+../Core/Src/littlefs/bd/lfs_rambd.c:120:5:lfs_rambd_erase	24	static
+../Core/Src/littlefs/bd/lfs_rambd.c:137:5:lfs_rambd_sync	16	static

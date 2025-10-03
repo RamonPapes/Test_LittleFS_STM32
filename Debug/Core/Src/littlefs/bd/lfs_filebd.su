@@ -1,0 +1,7 @@
+../Core/Src/littlefs/bd/lfs_filebd.c:18:5:lfs_filebd_createcfg	32	static
+../Core/Src/littlefs/bd/lfs_filebd.c:51:5:lfs_filebd_create	24	static
+../Core/Src/littlefs/bd/lfs_filebd.c:68:5:lfs_filebd_destroy	24	static
+../Core/Src/littlefs/bd/lfs_filebd.c:81:5:lfs_filebd_read	48	static
+../Core/Src/littlefs/bd/lfs_filebd.c:118:5:lfs_filebd_prog	72	static
+../Core/Src/littlefs/bd/lfs_filebd.c:172:5:lfs_filebd_erase	48	static
+../Core/Src/littlefs/bd/lfs_filebd.c:202:5:lfs_filebd_sync	24	static

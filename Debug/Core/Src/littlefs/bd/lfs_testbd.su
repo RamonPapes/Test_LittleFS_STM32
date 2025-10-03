@@ -1,0 +1,15 @@
+../Core/Src/littlefs/bd/../../littlefs/bd/../../littlefs/bd/../../littlefs/lfs_util.h:219:21:lfs_malloc	16	static
+../Core/Src/littlefs/bd/../../littlefs/bd/../../littlefs/bd/../../littlefs/lfs_util.h:229:20:lfs_free	16	static
+../Core/Src/littlefs/bd/lfs_testbd.c:14:5:lfs_testbd_createcfg	48	static
+../Core/Src/littlefs/bd/lfs_testbd.c:71:5:lfs_testbd_create	24	static
+../Core/Src/littlefs/bd/lfs_testbd.c:88:5:lfs_testbd_destroy	32	static
+../Core/Src/littlefs/bd/lfs_testbd.c:107:12:lfs_testbd_rawread	40	static
+../Core/Src/littlefs/bd/lfs_testbd.c:117:12:lfs_testbd_rawprog	40	static
+../Core/Src/littlefs/bd/lfs_testbd.c:127:12:lfs_testbd_rawerase	24	static
+../Core/Src/littlefs/bd/lfs_testbd.c:137:12:lfs_testbd_rawsync	24	static
+../Core/Src/littlefs/bd/lfs_testbd.c:147:5:lfs_testbd_read	40	static
+../Core/Src/littlefs/bd/lfs_testbd.c:172:5:lfs_testbd_prog	40	static
+../Core/Src/littlefs/bd/lfs_testbd.c:221:5:lfs_testbd_erase	24	static
+../Core/Src/littlefs/bd/lfs_testbd.c:268:5:lfs_testbd_sync	24	static
+../Core/Src/littlefs/bd/lfs_testbd.c:277:20:lfs_testbd_getwear	24	static
+../Core/Src/littlefs/bd/lfs_testbd.c:290:5:lfs_testbd_setwear	32	static
